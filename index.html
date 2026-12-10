@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ru" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QR-меню и полиграфия для кафе — Plait, Алматы</title>
+<meta name="description" content="Электронное меню по QR, дизайн и печать меню, визитки, брендированные стаканы и подарки для кафе и ресторанов. Алматы и весь Казахстан.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="QR-меню и полиграфия для кафе — Plait, Алматы">
+<meta property="og:description" content="QR-меню, печать меню и брендированная продукция для кафе и ресторанов по всему Казахстану.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="kk_KZ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#15110d">
+<link rel="canonical" href="https://plait.kz/">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Plait","description":"QR-меню, полиграфия, брендирование и дизайн для кафе и ресторанов","url":"https://plait.kz/","image":"https://plait.kz/share.jpg","address":{"@type":"PostalAddress","addressLocality":"Алматы","addressCountry":"KZ"},"areaServed":{"@type":"Country","name":"Казахстан"}}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Golos+Text:wght@400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+/* client's own colours (Q11): the logo's black and gold on a warm dark ground; Montserrat matches the
+   logo's "MENU STUDIO" line, Golos Text reads Russian and Kazakh well; Caveat is the cards' handwritten line */
+:root {
+  --p-bg: #15110d; --p-surface: #1f1914; --p-ink: #f3ece0; --p-muted: #a99c88;
+  --p-accent: #c9a15a; --p-accent-ink: #15110d; --p-action: #c9a15a; --p-action-ink: #15110d;
+  --p-inv-bg: #f3ece0; --p-inv-surface: #e1dacf; --p-inv-ink: #15110d; --p-inv-muted: #605a53;
+  --p-inv-accent: #15110d; --p-inv-accent-ink: #f3ece0; --p-inv-action: #15110d; --p-inv-action-ink: #f3ece0;
+  --font-display: "Montserrat", system-ui, sans-serif;
+  --font-text: "Golos Text", system-ui, sans-serif;
+  --display-weight: 500;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.03em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+/* the logo: the Plait wordmark with the leaf over the i, and the MENU STUDIO line */
+.logo { display: inline-flex; flex-direction: column; align-items: center; line-height: 1; color: var(--ink); text-decoration: none; }
+.logo__word { font-family: var(--font-display); font-weight: 500; font-size: 28px; letter-spacing: -0.01em; position: relative; }
+.logo__i { position: relative; }
+.logo__leaf { position: absolute; left: 50%; top: -0.32em; width: 0.46em; height: 0.46em; transform: translateX(-30%); color: var(--accent); }
+.logo__sub { font-family: var(--font-display); font-size: 8px; letter-spacing: 0.42em; margin-top: 4px; padding-left: 0.42em; color: var(--muted); }
+.footer .logo__word { font-size: 48px; }
+.footer .logo__sub { font-size: 12px; margin-top: 8px; }
+@media (max-width: 639px) { .logo__word { font-size: 24px; } .logo__sub { font-size: 7px; } .footer .logo__word { font-size: 32px; } }
+/* the language switch: two plain words in the nav */
+.lang { display: inline-flex; gap: 2px; border: 1px solid var(--line); border-radius: 999px; padding: 2px; }
+.lang button { font: 500 13px/1 var(--font-text); color: var(--muted); background: none; border: 0; border-radius: 999px; min-width: 44px; height: 36px; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--surface, #1f1914); color: var(--ink); }
+.hand { font-family: "Caveat", cursive; font-weight: 500; font-size: 30px; line-height: 1.1; color: var(--accent); margin-top: var(--s-6); }
+@media (max-width: 639px) { .hand { font-size: 26px; margin-top: var(--s-5); } }
+.hero h1 { --ly-h1: clamp(32px, 3.2vw + 4px, 52px); font-size: var(--ly-h1); line-height: 1.08; }
+/* the iiko line under the plans */
+.addon { display: flex; align-items: center; gap: var(--s-4); margin-top: var(--s-6); padding: var(--s-5) var(--s-6); border: 1px dashed color-mix(in oklab, var(--accent) 60%, transparent); border-radius: var(--r-md); }
+.addon b { color: var(--accent); font-weight: 500; }
+.plan__for { color: var(--muted); margin: 0; }
+.contacts { list-style: none; padding: 0; margin: var(--s-6) 0 0; }
+.contacts li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: var(--s-4); padding-block: var(--s-4); border-bottom: 1px solid var(--line); }
+.contacts span { color: var(--muted); }
+/* picture-develops: the steps photograph, as tall as the list beside it */
+.develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit, 560px)); }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
+.card--plan { display: flex; flex-direction: column; }
+.card--plan > .btn { margin-top: auto; }
+.credits > summary::after { content: none; }
+.addon { gap: var(--s-2); border-width: 1px 0; border-radius: 0; padding-inline: 0; }
+#services .rows > li { padding-block: 12px; }
+@media (max-width: 1023px) { #services .frame { aspect-ratio: 4 / 3; height: auto; margin-top: var(--s-7); } }
+@media (max-width: 639px) { .hand { display: none; } .hero h1 { --ly-h1: 30px; } }
+.footer .logo { align-items: flex-start; }
+.footer .logo__sub { padding-left: 0.1em; }
+.logo__leaf { width: 0.5em; height: 0.5em; top: -0.36em; transform: translateX(-20%); }
+.t-h3-lg { font-family: var(--font-display); font-weight: 500; font-size: clamp(28px, 2vw + 8px, 40px); line-height: 1.1; letter-spacing: -0.02em; margin: 0; }
+.steps-rows .step-num { color: var(--accent); font-family: var(--font-display); }
+</style>
+</head>
+<body>
+<!-- type: service
+     deal: hero split, nav nav-split, close close-photo, footer footer-dark, rhythm surface-pairs, buttons solid, mark: the client's logo
+     moments: picture-develops on the steps photograph
+     palette: the client's own (logo black and gold on a warm dark ground, the user's choice), not the dealt light palette -->
+
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top" data-i18n="skip">К содержанию</a>
+    <nav class="nav__links" aria-label="Основное меню">
+      <div class="nav__item"><a class="nav__link" href="#services" data-i18n="n_services">Услуги</a></div>
+      <div class="nav__item"><a class="nav__link" href="#tariffs" data-i18n="n_tariffs">Тарифы</a></div>
+      <div class="nav__item"><a class="nav__link" href="#steps" data-i18n="n_steps">Этапы</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq" data-i18n="n_faq">Вопросы</a></div>
+    </nav>
+    <a class="nav__logo logo" href="#top" aria-label="Plait Menu Studio">
+      <span class="logo__word">Pla<span class="logo__i">ı<svg class="logo__leaf" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21C2 11 8 4 21 3c1 11-6 18-18 18z" fill="currentColor"/><path d="M5 19 16 8" stroke="var(--bg)" stroke-width="1.6" stroke-linecap="round"/></svg></span>t</span>
+      <span class="logo__sub">MENU STUDIO</span>
+    </a>
+    <div class="nav__actions">
+      <div class="lang" role="group" aria-label="Язык сайта">
+        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+        <button type="button" data-lang="kk" aria-pressed="false">KZ</button>
+      </div>
+      <a class="btn btn--primary" href="#contact-form" data-wa="general" data-i18n="cta">Оставить заявку</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <h1 id="hero-h" data-i18n="h1">Полиграфия, брендирование и дизайн для бизнеса. <span class="muted">QR‑меню для кафе и ресторанов.</span></h1>
+        <p class="hero__lead" data-i18n="lead">От идеи до готового продукта: дизайн, печать меню и брендированной продукции, электронное меню по QR. Алматы и весь Казахстан.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#contact-form" data-wa="general"><span data-i18n="cta">Оставить заявку</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="#tariffs" data-i18n="see_tariffs">Смотреть тарифы</a>
+        </div>
+        <p class="hand" data-i18n="hand">От идеи до результата</p>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <!-- stand-in from Unsplash (Duong Ngan): replace with a photograph of Plait's own printed menu -->
+        <img src="img/hero.jpg" alt="Открытое меню ресторана на деревянном столе" style="--ly-pos: 50% 50%" fetchpriority="high" data-source="library" data-subject="printed restaurant menu">
+        <div class="ly-float">
+          <div class="ly-float__row"><span class="ly-live" data-i18n="float_k">QR-меню</span></div>
+          <div class="ly-float__title" data-i18n="float_t">Цены и блюда обновляются без перепечатки</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="services" style="--hm: 2" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="grid grid--top fill" data-peek>
+        <div class="span-5">
+          <div class="section-head">
+            <h2 id="services-h" data-i18n="s_h">Что мы делаем</h2>
+            <p data-i18n="s_p">Меню для кафе и ресторанов — наше ядро. Вокруг него полиграфия, брендирование и подарки.</p>
+          </div>
+          <ul class="rows">
+            <li data-peek-to="qr" tabindex="0"><span class="rows__name" data-i18n="s1_t">QR-меню для кафе и ресторанов</span><p data-i18n="s1_p">Гость сканирует код на столе и открывает меню в телефоне. Цены и блюда вы меняете сами.</p></li>
+            <li data-peek-to="paper" tabindex="0"><span class="rows__name" data-i18n="s2_t">Дизайн и печать бумажных меню</span><p data-i18n="s2_p">Делаем макет и печатаем меню, барные карты и тейбл-тенты.</p></li>
+            <li data-peek-to="print" tabindex="0"><span class="rows__name" data-i18n="s3_t">Полиграфия</span><p data-i18n="s3_p">Визитки, листовки, буклеты, наклейки и таблички с QR-кодом для столов.</p></li>
+            <li data-peek-to="brand" tabindex="0"><span class="rows__name" data-i18n="s4_t">Брендированная продукция</span><p data-i18n="s4_p">Стаканы, пакеты, кружки, футболки и коробки с вашим логотипом.</p></li>
+            <li data-peek-to="gifts" tabindex="0"><span class="rows__name" data-i18n="s5_t">Сувениры и подарки</span><p data-i18n="s5_p">Календари, ежедневники, подарочные наборы и сертификаты для гостей и партнёров.</p></li>
+          </ul>
+        </div>
+        <!-- stand-ins from Unsplash: replace each with Plait's own work -->
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" data-peek-for="qr" src="img/qr.jpg" alt="Тейбл-тент с меню на столе в кафе" data-source="library" data-subject="phone with QR code">
+          <img class="frame__img" data-peek-for="paper" src="img/paper.jpg" alt="Бумажное меню на столе рядом с чашкой кофе" hidden data-source="library" data-subject="paper menu">
+          <img class="frame__img" data-peek-for="print" src="img/print.jpg" alt="Чёрная визитка в руке" hidden data-source="library" data-subject="business card">
+          <img class="frame__img" data-peek-for="brand" src="img/brand.jpg" alt="Два крафтовых стакана с чёрными крышками" hidden data-source="library" data-subject="paper cup">
+          <img class="frame__img" data-peek-for="gifts" src="img/gifts.jpg" alt="Крафтовая подарочная коробка с красной лентой" hidden data-source="library" data-subject="gift boxes">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="tariffs" aria-labelledby="tariffs-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="tariffs-h" data-i18n="t_h">Тарифы QR-меню. <span class="muted">Стоимость считаем под ваше заведение.</span></h2>
+      </div>
+      <div class="grid">
+        <article class="card card--plan span-4">
+          <h3 data-i18n="t1">Базовый</h3>
+          <p class="plan__for" data-i18n="t1_for">Меню в телефоне гостя.</p>
+          <ul class="checks">
+            <li data-i18n="f_menu">Электронное меню по QR-коду</li>
+            <li data-i18n="f_update">Обновление цен и блюд</li>
+          </ul>
+          <a class="btn btn--secondary" href="#contact-form" data-wa="tariff" data-tariff="t1" data-i18n="price_btn">Узнать стоимость</a>
+        </article>
+        <article class="card card--plan is-featured span-4">
+          <h3 data-i18n="t2">Стандарт</h3>
+          <p class="plan__for" data-i18n="t2_for">Гость сам собирает заказ.</p>
+          <ul class="checks">
+            <li data-i18n="f_all1">Всё из Базового</li>
+            <li data-i18n="f_cart">Корзина для гостя</li>
+            <li data-i18n="f_report">Отчёт по каждому столу</li>
+          </ul>
+          <a class="btn btn--primary" href="#contact-form" data-wa="tariff" data-tariff="t2" data-i18n="price_btn">Узнать стоимость</a>
+        </article>
+        <article class="card card--plan span-4">
+          <h3 data-i18n="t3">Премиум</h3>
+          <p class="plan__for" data-i18n="t3_for">Для зала с официантами.</p>
+          <ul class="checks">
+            <li data-i18n="f_all2">Всё из Стандарта</li>
+            <li data-i18n="f_call">Вызов официанта</li>
+            <li data-i18n="f_accounts">Аккаунты официантов</li>
+            <li data-i18n="f_analytics">Расширенная аналитика</li>
+          </ul>
+          <a class="btn btn--secondary" href="#contact-form" data-wa="tariff" data-tariff="t3" data-i18n="price_btn">Узнать стоимость</a>
+        </article>
+      </div>
+      <p class="addon" data-i18n="iiko"><b>+ Интеграция с iiko</b> — к любому тарифу</p>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="steps" aria-labelledby="steps-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5">
+          <div class="section-head"><h2 id="steps-h" data-i18n="st_h">Как мы работаем: 4 шага</h2></div>
+          <ul class="rows steps-rows">
+            <li><span class="rows__name"><span class="step-num">1</span> <span data-i18n="st1_t">Заявка</span></span><p data-i18n="st1_p">Пишете в WhatsApp или оставляете заявку на сайте.</p></li>
+            <li><span class="rows__name"><span class="step-num">2</span> <span data-i18n="st2_t">Просчёт и демо</span></span><p data-i18n="st2_p">Считаем стоимость и показываем, как будет выглядеть меню.</p></li>
+            <li><span class="rows__name"><span class="step-num">3</span> <span data-i18n="st3_t">Согласование дизайна</span></span><p data-i18n="st3_p">Вносим правки и утверждаем макет вместе с вами.</p></li>
+            <li><span class="rows__name"><span class="step-num">4</span> <span data-i18n="st4_t">Запуск или печать и доставка</span></span><p data-i18n="st4_p">Подключаем QR-меню или печатаем тираж и доставляем.</p></li>
+          </ul>
+        </div>
+        <!-- stand-in from Unsplash (Bank Phrom): replace with a photograph of a Plait print run -->
+        <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="img/steps.jpg" alt="Печатная машина выпускает тираж" width="1400" height="934" loading="lazy" data-source="library" data-subject="printed flyers"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2" id="faq" style="--hm: 3" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="group">
+      <div class="grid grid--top">
+        <div class="span-5 stack-4">
+          <h2 id="faq-h" data-i18n="q_h">Частые вопросы</h2>
+          <p class="muted" data-i18n="q_p">Не нашли ответ — напишите нам.</p>
+          <p><a class="link" href="#contact-form" data-wa="question" data-i18n="q_link">Задать вопрос в WhatsApp</a></p>
+        </div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3 data-i18n="q1">Сколько времени занимает подключение QR-меню?</h3><p data-i18n="a1" data-assumed>Обычно от одного до трёх дней после того, как вы пришлёте позиции и цены. Точный срок назовём при просчёте.</p></div>
+          <div class="faq__item"><h3 data-i18n="q2">Работаете ли вы в других городах?</h3><p data-i18n="a2">Да, по всему Казахстану. QR-меню подключаем удалённо, печатную продукцию отправляем доставкой.</p></div>
+          <div class="faq__item"><h3 data-i18n="q3">Можно ли заказать маленький тираж?</h3><p data-i18n="a3" data-assumed>Да, печатаем и небольшие тиражи. Минимальный объём зависит от продукции, его назовём при просчёте.</p></div>
+          <div class="faq__item"><h3 data-i18n="q4">Есть ли у вас свой дизайнер?</h3><p data-i18n="a4">Да, дизайн делаем сами: от меню и визиток до логотипа в векторе.</p></div>
+        </div>
+      </div>
+      </div>
+      <div class="group" id="contact-form">
+      <div class="grid grid--top">
+        <div class="span-5">
+          <div class="section-head">
+            <h3 id="form-h" class="t-h3-lg" data-i18n="c_h">Заявка на просчёт</h3>
+            <p data-i18n="c_p">Заполните форму — откроется WhatsApp с готовым сообщением. Работаем по всему Казахстану.</p>
+          </div>
+          <ul class="contacts">
+            <li><span>WhatsApp</span><a class="link" href="#" data-wa="general" data-contact="wa">+7 7XX XXX XX XX</a></li>
+            <li><span>Instagram</span><a class="link" href="#" data-contact="ig">@plait.kz</a></li>
+            <li><span data-i18n="phone">Телефон</span><a class="link" href="#" data-contact="tel">+7 7XX XXX XX XX</a></li>
+          </ul>
+        </div>
+        <div class="span-6 start-7">
+          <form class="form" id="lead-form" action="#" method="get" data-endpoint="" novalidate>
+            <div class="field"><label for="f-name" data-i18n="l_name">Имя</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+              <p class="field__error" id="f-name-err" hidden data-i18n="e_name" data-text="Напишите, как к вам обращаться.">Напишите, как к вам обращаться.</p></div>
+            <div class="field"><label for="f-phone" data-i18n="l_phone">Телефон</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-err">
+              <p class="field__error" id="f-phone-err" hidden data-i18n="e_phone" data-text="Напишите номер телефона.">Напишите номер телефона.</p></div>
+            <div class="field field--full"><label for="f-need" data-i18n="l_need">Что нужно</label>
+              <textarea id="f-need" name="need" rows="4" required aria-describedby="f-need-err"></textarea>
+              <p class="field__error" id="f-need-err" hidden data-i18n="e_need" data-text="Коротко опишите задачу: например, QR-меню на 12 столов.">Коротко опишите задачу: например, QR-меню на 12 столов.</p></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit" data-i18n="cta">Оставить заявку</button></div>
+            <p class="form__status" role="status" data-form-status></p>
+            <p class="t-small muted" data-i18n="c_note">Откроется WhatsApp с вашим сообщением — останется нажать «Отправить».</p>
+          </form>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h" data-i18n="cl_h">Обсудим меню для вашего заведения</h2><p class="t-lead" data-i18n="cl_p">Посчитаем стоимость и покажем демо в WhatsApp.</p></div>
+        <a class="btn btn--primary" href="#contact-form" data-wa="general"><span data-i18n="cta">Оставить заявку</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <!-- stand-in from Unsplash (Valeriia Ruban): replace with a client's room using Plait menus -->
+      <div class="close__media"><img src="img/room.jpg" alt="Вечерний зал ресторана с тёмными стенами и подвесными лампами" loading="lazy" data-source="library" data-subject="restaurant dining room"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="logo" href="#top" aria-label="Plait Menu Studio">
+            <span class="logo__word">Pla<span class="logo__i">ı<svg class="logo__leaf" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21C2 11 8 4 21 3c1 11-6 18-18 18z" fill="currentColor"/><path d="M5 19 16 8" stroke="var(--bg)" stroke-width="1.6" stroke-linecap="round"/></svg></span>t</span>
+            <span class="logo__sub">MENU STUDIO</span>
+          </a>
+          <p class="footer__lede" data-i18n="ft_lede">Полиграфия, брендирование, дизайн и QR-меню для кафе и ресторанов. Алматы и весь Казахстан.</p>
+        </div>
+        <div class="span-2 start-7 footer__col"><h3 data-i18n="n_services">Услуги</h3><ul>
+          <li><a href="#services" data-i18n="ft_qr">QR-меню</a></li><li><a href="#services" data-i18n="ft_paper">Бумажные меню</a></li><li><a href="#services" data-i18n="s3_t">Полиграфия</a></li><li><a href="#services" data-i18n="ft_brand">Брендирование</a></li><li><a href="#services" data-i18n="ft_gifts">Сувениры</a></li></ul></div>
+        <div class="span-2 start-9 footer__col"><h3 data-i18n="ft_company">Компания</h3><ul>
+          <li><a href="#tariffs" data-i18n="n_tariffs">Тарифы</a></li><li><a href="#steps" data-i18n="n_steps">Этапы</a></li><li><a href="#faq" data-i18n="n_faq">Вопросы</a></li></ul></div>
+        <div class="span-2 start-11 footer__col"><h3 data-i18n="ft_contacts">Контакты</h3><ul>
+          <li><a href="#" data-wa="general" data-contact="wa">WhatsApp</a></li><li><a href="#" data-contact="ig">Instagram</a></li><li><a href="#" data-contact="tel" data-i18n="phone">Телефон</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Plait</span>
+        <details class="credits"><summary data-i18n="credits">Фото: Unsplash</summary>
+          <p>Duong Ngan, saronita, Annie Spratt, Giorgio Trovato, Ceyda Çiftci, Jornada Produtora, Bank Phrom, Valeriia Ruban — <a href="https://unsplash.com/license">Unsplash License</a></p>
+        </details>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="site.js" defer></script>
+</body>
+</html>
