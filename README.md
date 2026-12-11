@@ -11,11 +11,11 @@
 
 Фото — временные с Unsplash, лежат в папке `img/`. Замените файлы на свои работы с теми же именами.
 Картинка для соцсетей: положите `share.jpg` (1200×630) рядом с `index.html` и добавьте в `<head>`:
-`<meta property="og:image" content="https://plait.kz/share.jpg">`
+`<meta property="og:image" content="https://www.plait.kz/share.jpg">`
 
 ## Деплой на Vercel
 1. Залить папку в репозиторий GitHub.
 2. Vercel → Add New Project → выбрать репозиторий → Framework: Other → Deploy.
 3. Settings → Domains → добавить `plait.kz` и прописать DNS-записи, которые покажет Vercel.
 
-Казахская версия открывается переключателем RU/KZ или по ссылке `https://plait.kz/#kz`.
+Казахская версия открывается переключателем RU/KZ или по ссылке `https://www.plait.kz/#kz`.
